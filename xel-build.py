@@ -37,7 +37,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://xlfn.dev"
 
 # Xel's YouTube channel. Change it here, then rebuild.
-CHANNEL_URL = "https://www.youtube.com/@xelxlnf"
+CHANNEL_URL = "https://www.youtube.com/@xelxlfn"
 
 KINDS = ("teaser", "digest", "explainer", "deep-dive", "report", "essay")
 # Teasers carry no facts, so they render no Sources section and no claim chips.

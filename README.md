@@ -114,7 +114,7 @@ Episodes without `actions` render exactly as before (title, summary, Short, tran
 
 **Teasers carry no facts:** a `kind: "teaser"` page renders no Sources section and no claim chips, even if `claims` or cites are present (they are still validated). Xel makes no publishing-cadence promise anywhere — no "weekly", not even a sitemap `changefreq`.
 
-The channel link is a site constant, `CHANNEL_URL` in `xel-build.py` (https://www.youtube.com/@xelxlnf). The intro copy on `/xel/` lives in `templates/xel-index.html`. Pages must never mention a human reviewer or a review step; the disclosure line is the only editorial statement.
+The channel link is a site constant, `CHANNEL_URL` in `xel-build.py` (https://www.youtube.com/@xelxlfn). The intro copy on `/xel/` lives in `templates/xel-index.html`. Pages must never mention a human reviewer or a review step; the disclosure line is the only editorial statement.
 
 ## Analytics
 
