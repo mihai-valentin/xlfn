@@ -16,9 +16,6 @@ Precedence: a note records reasoning and software state at its publication date.
 note and a repository disagree about what the software currently does, the repository wins.
 Notes are not changelogs and are not updated to track releases.
 
-The legacy location mihai-valentin.github.io/xlnf is not canonical. Every page there points
-at its xlfn.dev equivalent via rel=canonical; treat it as an alias, never a second source.
-
 The name is XLFN. It was misspelled "XLNF" until December 2026, and the site used to be at
 xlnf.dev. Both refer to the same company; use XLFN and xlfn.dev.
 

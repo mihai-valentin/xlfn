@@ -2,7 +2,7 @@
 
 > Xtremely Lightweight Factory of Nonsense · eXperimental Lab for Nerds · eXecutable Late-Friday Nightmares
 
-The public site for XLFN — a consultancy, a lab, and a vibe. Single-page **card-site**. Plain HTML/CSS/JS, zero build step, served via GitHub Pages.
+The public site for XLFN — a consultancy, a lab, and a vibe. Single-page **card-site**. Plain HTML/CSS/JS, zero build step, served via DigitalOcean App Platform.
 
 ## Local preview
 
@@ -28,11 +28,9 @@ The spec is committed at [`.do/app.yaml`](.do/app.yaml): static site, no build c
 - **Leave the record DNS-only (grey cloud) until the certificate is issued.** With the orange cloud on, Cloudflare terminates TLS itself and can intercept the ACME challenge, so App Platform's certificate never validates and the domain sits in a pending state. Turn the proxy on afterwards if you want it, with SSL mode **Full (strict)** — anything less gives you a Cloudflare-to-origin leg that isn't verified.
 - `www` is handled by a Cloudflare redirect rule to the apex, not by a second App Platform domain, so only one hostname ever serves the content.
 
-### Leaving GitHub Pages
+### GitHub Pages (retired)
 
-Pages still serves the old content from the **`master`** branch, which is deliberately left behind at the last pre-migration commit. `main` is the live branch now. Once `xlfn.dev` is verified working, disable Pages in the repository settings and delete `master`, otherwise the same pages stay reachable on two hostnames. Every canonical URL already points at `xlfn.dev`, so search engines consolidate on the right one in the meantime.
-
-`.nojekyll` is vestigial on App Platform — it only ever mattered to Pages. Keep it until `master` is gone.
+Pages was switched off on 2026-12-28, together with the rename of the repository to `xlfn`. The **`master`** branch still holds the last pre-migration version and is no longer served. `.nojekyll` only ever mattered to Pages.
 
 ## Structure
 
@@ -166,7 +164,7 @@ Still worth doing once: add `xlfn.dev` as a property in Google Search Console an
 
 Canonical URLs are absolute and hardcoded to `https://xlfn.dev`. Changing domain again means a find-and-replace across every page plus `sitemap.xml`, `robots.txt`, `llms.txt`, `llm.html` and the `BASE` constant in `check-notes.py` — 72 occurrences last time.
 
-**While `master` still exists**, GitHub Pages serves a copy of the site on `mihai-valentin.github.io/xlnf`. The canonicals there point at `xlfn.dev`, which is what you want, but the duplicate only fully goes away when Pages is switched off.
+GitHub Pages was switched off on 2026-12-28, when the repository was renamed from `xlnf` to `xlfn`. The old `mihai-valentin.github.io` address no longer serves anything.
 
 ## License
 

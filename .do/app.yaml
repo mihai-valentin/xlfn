@@ -17,7 +17,7 @@ static_sites:
   - name: site
 
     github:
-      repo: mihai-valentin/xlnf
+      repo: mihai-valentin/xlfn
       branch: main
       deploy_on_push: true # every push to main redeploys
 
