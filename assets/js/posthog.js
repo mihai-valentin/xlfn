@@ -1,4 +1,4 @@
-// XLNF — posthog.js
+// XLFN — posthog.js
 // PostHog init for the /notes/ layer.
 //
 // index.html inlines this same init in <head> so its pageview fires before first

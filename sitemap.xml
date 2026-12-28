@@ -7,101 +7,101 @@
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://xlnf.dev/</loc>
+    <loc>https://xlfn.dev/</loc>
     <lastmod>2026-11-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/notes/</loc>
+    <loc>https://xlfn.dev/notes/</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/notes/giving-claude-code-a-map-of-your-projects/</loc>
+    <loc>https://xlfn.dev/notes/giving-claude-code-a-map-of-your-projects/</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/notes/surviving-context-compaction-with-a-handoff-doc/</loc>
+    <loc>https://xlfn.dev/notes/surviving-context-compaction-with-a-handoff-doc/</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/notes/wsl-2-check-point-vpn-hub-mode/</loc>
+    <loc>https://xlfn.dev/notes/wsl-2-check-point-vpn-hub-mode/</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/notes/cdp-jumping-to-project-directories-by-label/</loc>
+    <loc>https://xlfn.dev/notes/cdp-jumping-to-project-directories-by-label/</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/notes/running-wsl-shell-functions-from-powershell/</loc>
+    <loc>https://xlfn.dev/notes/running-wsl-shell-functions-from-powershell/</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <!-- xel:start -->
   <url>
-    <loc>https://xlnf.dev/xel/</loc>
+    <loc>https://xlfn.dev/xel/</loc>
     <lastmod>2026-11-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/xel/what-would-let-me-say-done/</loc>
+    <loc>https://xlfn.dev/xel/what-would-let-me-say-done/</loc>
     <lastmod>2026-11-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/xel/did-the-seller-break-the-deal/</loc>
+    <loc>https://xlfn.dev/xel/did-the-seller-break-the-deal/</loc>
     <lastmod>2026-11-16</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/xel/done-is-a-claim/</loc>
+    <loc>https://xlfn.dev/xel/done-is-a-claim/</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/xel/agent-reached-chatbot-through-dns/</loc>
+    <loc>https://xlfn.dev/xel/agent-reached-chatbot-through-dns/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/xel/agents-message-board-who-sent-that/</loc>
+    <loc>https://xlfn.dev/xel/agents-message-board-who-sent-that/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/xel/icml-hidden-instructions-peer-review/</loc>
+    <loc>https://xlfn.dev/xel/icml-hidden-instructions-peer-review/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/xel/wsl-checkpoint-missing-reply/</loc>
+    <loc>https://xlfn.dev/xel/wsl-checkpoint-missing-reply/</loc>
     <lastmod>2026-11-11</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/xel/wsl-checkpoint-route-fix/</loc>
+    <loc>https://xlfn.dev/xel/wsl-checkpoint-route-fix/</loc>
     <lastmod>2026-11-11</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://xlnf.dev/xel/hello-world/</loc>
+    <loc>https://xlfn.dev/xel/hello-world/</loc>
     <lastmod>2026-11-10</lastmod>
     <priority>0.6</priority>
   </url>
   <!-- xel:end -->
   <url>
-    <loc>https://xlnf.dev/llm.html</loc>
+    <loc>https://xlfn.dev/llm.html</loc>
     <lastmod>2026-11-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

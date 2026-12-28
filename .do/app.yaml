@@ -1,4 +1,4 @@
-# DigitalOcean App Platform — App Spec for the XLNF site.
+# DigitalOcean App Platform — App Spec for the XLFN site.
 #
 # Static site, no build step: the repo root is served as-is. App Platform reads
 # this file when an app is created from this repository; afterwards, apply
@@ -39,7 +39,7 @@ static_sites:
     # duplicate instead of treating it as missing.
 
 domains:
-  - domain: xlnf.dev
+  - domain: xlfn.dev
     type: PRIMARY
     # zone is intentionally omitted: DNS is managed in Cloudflare, not
     # DigitalOcean. Setting `zone` makes App Platform try to manage records in
@@ -47,3 +47,5 @@ domains:
     #
     # www is handled by a Cloudflare redirect rule to the apex rather than
     # being added here, so only one hostname ever serves the content.
+  - domain: xlnf.dev # the old, misspelled domain; Cloudflare redirects it here
+    type: ALIAS

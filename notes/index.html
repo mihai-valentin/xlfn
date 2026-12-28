@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Notes · XLNF</title>
-  <meta name="description" content="Write-ups from the XLNF lab — debugging stories, tooling decisions and the occasional fix worth documenting. Short, technical, and specific.">
-  <link rel="canonical" href="https://xlnf.dev/notes/">
+  <title>Notes · XLFN</title>
+  <meta name="description" content="Write-ups from the XLFN lab — debugging stories, tooling decisions and the occasional fix worth documenting. Short, technical, and specific.">
+  <link rel="canonical" href="https://xlfn.dev/notes/">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <meta name="robots" content="index, follow, max-image-preview:large">
 
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="XLNF">
-  <meta property="og:title" content="Notes · XLNF">
-  <meta property="og:description" content="Write-ups from the XLNF lab — debugging stories, tooling decisions and the occasional fix worth documenting.">
-  <meta property="og:url" content="https://xlnf.dev/notes/">
+  <meta property="og:site_name" content="XLFN">
+  <meta property="og:title" content="Notes · XLFN">
+  <meta property="og:description" content="Write-ups from the XLFN lab — debugging stories, tooling decisions and the occasional fix worth documenting.">
+  <meta property="og:url" content="https://xlfn.dev/notes/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Notes · XLNF">
-  <meta name="twitter:description" content="Write-ups from the XLNF lab — debugging stories, tooling decisions and the occasional fix worth documenting.">
+  <meta name="twitter:title" content="Notes · XLFN">
+  <meta name="twitter:description" content="Write-ups from the XLFN lab — debugging stories, tooling decisions and the occasional fix worth documenting.">
 
   <link rel="alternate" type="text/markdown" href="../llms.txt" title="llms.txt">
   <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/JetBrainsMono-Regular.woff2" crossorigin>
@@ -27,20 +27,20 @@
   {
     "@context": "https://schema.org",
     "@type": "Blog",
-    "name": "XLNF Notes",
-    "description": "Write-ups from the XLNF lab — debugging stories, tooling decisions and fixes worth documenting.",
-    "url": "https://xlnf.dev/notes/",
+    "name": "XLFN Notes",
+    "description": "Write-ups from the XLFN lab — debugging stories, tooling decisions and fixes worth documenting.",
+    "url": "https://xlfn.dev/notes/",
     "inLanguage": "en",
     "publisher": {
       "@type": "Organization",
-      "name": "XLNF",
-      "url": "https://xlnf.dev/"
+      "name": "XLFN",
+      "url": "https://xlfn.dev/"
     },
     "blogPost": [
       {
         "@type": "TechArticle",
         "headline": "Giving Claude Code a map of your projects",
-        "url": "https://xlnf.dev/notes/giving-claude-code-a-map-of-your-projects/",
+        "url": "https://xlfn.dev/notes/giving-claude-code-a-map-of-your-projects/",
         "datePublished": "2026-09-12",
         "author": {
           "@type": "Person",
@@ -50,7 +50,7 @@
       {
         "@type": "TechArticle",
         "headline": "Surviving context compaction with a handoff doc",
-        "url": "https://xlnf.dev/notes/surviving-context-compaction-with-a-handoff-doc/",
+        "url": "https://xlfn.dev/notes/surviving-context-compaction-with-a-handoff-doc/",
         "datePublished": "2026-09-12",
         "author": {
           "@type": "Person",
@@ -60,7 +60,7 @@
       {
         "@type": "TechArticle",
         "headline": "WSL 2 loses all networking under Check Point VPN hub mode",
-        "url": "https://xlnf.dev/notes/wsl-2-check-point-vpn-hub-mode/",
+        "url": "https://xlfn.dev/notes/wsl-2-check-point-vpn-hub-mode/",
         "datePublished": "2026-09-12",
         "author": {
           "@type": "Person",
@@ -70,7 +70,7 @@
       {
         "@type": "TechArticle",
         "headline": "cdp: jumping to project directories by label, not by guess",
-        "url": "https://xlnf.dev/notes/cdp-jumping-to-project-directories-by-label/",
+        "url": "https://xlfn.dev/notes/cdp-jumping-to-project-directories-by-label/",
         "datePublished": "2026-09-12",
         "author": {
           "@type": "Person",
@@ -80,7 +80,7 @@
       {
         "@type": "TechArticle",
         "headline": "Running WSL shell functions from PowerShell",
-        "url": "https://xlnf.dev/notes/running-wsl-shell-functions-from-powershell/",
+        "url": "https://xlfn.dev/notes/running-wsl-shell-functions-from-powershell/",
         "datePublished": "2026-09-12",
         "author": {
           "@type": "Person",
@@ -95,7 +95,7 @@
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "XLNF", "item": "https://xlnf.dev/" },
+      { "@type": "ListItem", "position": 1, "name": "XLFN", "item": "https://xlfn.dev/" },
       { "@type": "ListItem", "position": 2, "name": "Notes" }
     ]
   }
@@ -105,7 +105,7 @@
     // FOUC guard: apply persisted theme before first paint.
     (function () {
       try {
-        var t = localStorage.getItem("xlnf-theme");
+        var t = localStorage.getItem("xlfn-theme");
         if (!t) {
           t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
         }
@@ -126,9 +126,9 @@
   <a class="skip-link" href="#main">skip to content</a>
   <header class="site-header">
     <div class="container">
-      <p class="prompt"><span class="pwd">~/xlnf/notes</span> $ ls -lt<span class="cursor">_</span></p>
+      <p class="prompt"><span class="pwd">~/xlfn/notes</span> $ ls -lt<span class="cursor">_</span></p>
       <div class="header-meta">
-        <span><a href="../">XLNF</a> :: notes</span>
+        <span><a href="../">XLFN</a> :: notes</span>
         <button id="theme-toggle" type="button" aria-label="toggle theme">☀</button>
       </div>
     </div>
@@ -138,7 +138,7 @@
     <div class="container">
       <nav class="breadcrumb" aria-label="breadcrumb">
         <ol>
-          <li><a href="../">xlnf</a></li>
+          <li><a href="../">xlfn</a></li>
           <li aria-current="page">notes</li>
         </ol>
       </nav>
@@ -214,7 +214,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <a href="../">← xlnf</a> · © XLNF · all rights reversed
+      <a href="../">← xlfn</a> · © XLFN · all rights reversed
     </div>
   </footer>
 </body>

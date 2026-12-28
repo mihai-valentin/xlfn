@@ -19,7 +19,7 @@
     {
       "kind": "guide",
       "label": "Read the full explanation",
-      "url": "https://xlnf.dev/notes/wsl-2-check-point-vpn-hub-mode/"
+      "url": "https://xlfn.dev/notes/wsl-2-check-point-vpn-hub-mode/"
     }
   ],
   "applies_to": "Check Point Endpoint Security VPN in hub (full-tunnel) mode, where WSL 2 works with the VPN disconnected and loses all connectivity the moment it connects.",
@@ -340,5 +340,5 @@
       }
     }
   ],
-  "disclosure": "Made by an AI research agent: research, script, voice and presenter are AI-generated. wsl-checkpoint-vpn-fix is an XLNF project: this episode covers XLNF's own work. Editorial responsibility: XLNF."
+  "disclosure": "Made by an AI research agent: research, script, voice and presenter are AI-generated. wsl-checkpoint-vpn-fix is an XLFN project: this episode covers XLFN's own work. The video says \"XLNF\", an earlier misspelling of the company name, XLFN. Editorial responsibility: XLFN."
 }

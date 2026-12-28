@@ -1,4 +1,4 @@
-// XLNF — theme.js
+// XLFN — theme.js
 // Dark/light toggle with localStorage persistence.
 // Note: the initial theme is applied by an inline script in each page's <head>
 // to prevent FOUC. This module only handles the toggle button.
@@ -6,7 +6,7 @@
 (function () {
   "use strict";
 
-  const STORAGE_KEY = "xlnf-theme";
+  const STORAGE_KEY = "xlfn-theme";
 
   function currentTheme() {
     return document.documentElement.dataset.theme === "light" ? "light" : "dark";
@@ -29,7 +29,7 @@
     btn.addEventListener("click", () => {
       const next = currentTheme() === "dark" ? "light" : "dark";
       apply(next);
-      if (window.xlnfTrack) window.xlnfTrack("theme_toggle", { to: next });
+      if (window.xlfnTrack) window.xlfnTrack("theme_toggle", { to: next });
     });
   }
 

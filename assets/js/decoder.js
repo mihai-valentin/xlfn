@@ -1,50 +1,50 @@
-// XLNF — decoder.js
-// Picks a random backronym for #xlnf-decoder on load; click to re-roll.
+// XLFN — decoder.js
+// Picks a random backronym for #xlfn-decoder on load; click to re-roll.
 
 (function () {
   "use strict";
 
   const BACKRONYMS = [
-    "Xtremely Lightweight Nonsense Factory",
-    "eXperimental Lab for Nebulous Futures",
-    "Xenomorphic Linear Noise Framework",
-    "eXecutable Late-Night Fever-dreams",
-    "Xylophone-Loving Neural Farmers",
-    "eXtensible Ledger of Null Functions",
-    "eXiled Linux Ninjas Federation",
-    "Xerox Like Not Found",
-    "eXtremely Late Nightly Failures",
-    "Xanthippe's Last Noble Fight",
-    "eXception Lives Next Friday",
-    "eXtraterrestrial Lambda Noodle Factory",
-    "eXit Loop Never Finishes",
-    "eXclusive League of Napping Freelancers",
-    "eXpired License, Needs Funding",
-    "Xylocaine for Legacy Node Frontends",
-    "eXhausted Laptop, Need Flatwhite",
-    "eXpert Level Null Feedback",
-    "Xi'an Lorry of Numbered Failures",
-    "eXploratory Lightbulb-Naming Foundation",
-    "eXcessively Loud Napping Facility",
-    "eXact Location: Not Found",
-    "eXtra-Large Number Factory",
-    "eXpedition Leader, Not Found",
-    "eXistential Loops, Nested Forever",
-    "eXciting Logs, No Flamegraph",
-    "eXplosive Launch, No Fallback",
-    "Xtra-terrestrial Laboratory for Novel Fauna",
-    "eXhaust Leak, Needs Fixing",
-    "eXhibit L: Not Functional",
-    "Xylem-Level Network Fluidity",
-    "eXtensive Logging, Negligible Facts",
-    "eXhumed Legacy Node Framework",
-    "eXotic Linguistic Noise Factory",
-    "eXpensive Lunches, Negligible Features",
-    "eXperimental License to Not Ship",
-    "eXemplary Level of Nothing Finished",
-    "Xenon-Lit Neon Futurism",
-    "eXit: Leave Nothing Finished",
-    "eXtract, Load, Never Finish",
+    "Xtremely Lightweight Factory of Nonsense",
+    "eXperimental Lab for Nerds",
+    "Xenomorphic Linear Framework of Noise",
+    "eXecutable Late-Friday Nightmares",
+    "Xylophone-Loving Farmers' Network",
+    "eXtensible Ledger of Functional Nulls",
+    "eXiled Linux Fans' Network",
+    "Xerox-Like, Frankly Nothing",
+    "eXtremely Late Friday Nights",
+    "Xanthippe's Last Fight, Narrated",
+    "eXception Lands Friday Night",
+    "eXtraterrestrial Lambda Factory for Noodles",
+    "eXit Loop? Finishes Never",
+    "eXclusive League of Freelance Nappers",
+    "eXpired License, Funding Needed",
+    "Xylocaine for Legacy Frontend Nerves",
+    "eXhausted Laptop, Flatwhite Needed",
+    "eXpert-Level Feedback: Null",
+    "Xi'an Lorry of Failures, Numbered",
+    "eXploratory Lightbulb-Forging Nonprofit",
+    "eXcessively Loud Facility for Napping",
+    "eXact Location: Frankly, Nowhere",
+    "eXtra-Large Factory of Numbers",
+    "eXpedition Leader Found Napping",
+    "eXistential Loops, Forever Nested",
+    "eXciting Logs, Few Notice",
+    "eXplosive Launch, Fallback: None",
+    "Xtra-terrestrial Laboratory: Fauna Nearby",
+    "eXhaust Leak, Fix Needed",
+    "eXhibit L: Functionally Nothing",
+    "Xylem-Level Fluid Networking",
+    "eXtensive Logging, Facts Negligible",
+    "eXhumed Legacy Framework Necromancy",
+    "eXotic Linguistic Factory Noise",
+    "eXpensive Lunches, Features Negligible",
+    "eXperimental License to Fail Nicely",
+    "eXemplary Level of Finishing Nothing",
+    "Xenon-Lit Futuristic Neon",
+    "eXit: Leave, Finish Nothing",
+    "eXtract, Load, Finish Never",
   ];
 
   function pickIndex(excluding) {
@@ -61,13 +61,13 @@
   }
 
   function init() {
-    const el = document.getElementById("xlnf-decoder");
+    const el = document.getElementById("xlfn-decoder");
     if (!el) return;
     render(el, pickIndex(-1));
     const reroll = () => {
       const prev = Number(el.dataset.index);
       render(el, pickIndex(Number.isNaN(prev) ? -1 : prev));
-      if (window.xlnfTrack) window.xlnfTrack("decoder_reroll");
+      if (window.xlfnTrack) window.xlfnTrack("decoder_reroll");
     };
     el.setAttribute("role", "button");
     el.setAttribute("tabindex", "0");
@@ -81,7 +81,7 @@
   }
 
   // Expose the full list for decoder.html to render.
-  window.XLNF_BACKRONYMS = BACKRONYMS;
+  window.XLFN_BACKRONYMS = BACKRONYMS;
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);

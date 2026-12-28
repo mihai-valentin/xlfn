@@ -1,4 +1,4 @@
-// XLNF — notes.js
+// XLFN — notes.js
 // Explicit analytics for the notes layer.
 //
 // PostHog's automatic $pageview already records that a note was loaded, but it
@@ -19,7 +19,7 @@
   var READ_FRACTION = 0.75;
 
   function track(name, props) {
-    if (window.xlnfTrack) window.xlnfTrack(name, props || {});
+    if (window.xlfnTrack) window.xlfnTrack(name, props || {});
   }
 
   function slugFromPath() {

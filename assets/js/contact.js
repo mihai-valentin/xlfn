@@ -1,4 +1,4 @@
-// XLNF — contact.js
+// XLFN — contact.js
 // POSTs #contact-form to Formspree via fetch; renders inline status.
 
 (function () {
@@ -36,18 +36,18 @@
         if (res.ok) {
           form.reset();
           setStatus(status, "sent. we'll be in touch.", "success");
-          if (window.xlnfTrack) window.xlnfTrack("contact_submit", { ok: true });
+          if (window.xlfnTrack) window.xlfnTrack("contact_submit", { ok: true });
         } else {
           const data = await res.json().catch(() => ({}));
           const msg =
             (data.errors && data.errors.map((x) => x.message).join("; ")) ||
             "submission failed";
           setStatus(status, msg, "error");
-          if (window.xlnfTrack) window.xlnfTrack("contact_submit", { ok: false, status: res.status });
+          if (window.xlfnTrack) window.xlfnTrack("contact_submit", { ok: false, status: res.status });
         }
       } catch (_err) {
         setStatus(status, "network error — try again later", "error");
-        if (window.xlnfTrack) window.xlnfTrack("contact_submit", { ok: false, network_error: true });
+        if (window.xlfnTrack) window.xlfnTrack("contact_submit", { ok: false, network_error: true });
       } finally {
         submit.disabled = false;
       }

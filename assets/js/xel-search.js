@@ -1,4 +1,4 @@
-// XLNF — xel-search.js
+// XLFN — xel-search.js
 // Filters the /xel/ catalogue as you type. Each entry carries data-search (title,
 // summary, kind, series, transcript), written by xel-build.py. Every word typed
 // must appear (AND), case- and accent-insensitive. The query is kept in ?q= so a

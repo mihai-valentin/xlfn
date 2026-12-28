@@ -33,7 +33,7 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-BASE = "https://xlnf.dev"
+BASE = "https://xlfn.dev"
 
 problems = []
 

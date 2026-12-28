@@ -1,4 +1,4 @@
-// XLNF — guild.js
+// XLFN — guild.js
 // Secondary form module. Section #guild is revealed when location.hash === "#guild".
 
 (function () {
@@ -19,7 +19,7 @@
     sec.scrollIntoView({ behavior: "smooth", block: "start" });
     const emailInput = document.querySelector("#guild-form [name=email]");
     if (emailInput) emailInput.focus({ preventScroll: true });
-    if (window.xlnfTrack) window.xlnfTrack("guild_revealed");
+    if (window.xlfnTrack) window.xlfnTrack("guild_revealed");
   }
 
   function init() {
@@ -51,18 +51,18 @@
         if (res.ok) {
           form.reset();
           setStatus(status, "enlisted. welcome to the guild.", "success");
-          if (window.xlnfTrack) window.xlnfTrack("guild_join", { ok: true });
+          if (window.xlfnTrack) window.xlfnTrack("guild_join", { ok: true });
         } else {
           const data = await res.json().catch(() => ({}));
           const msg =
             (data.errors && data.errors.map((x) => x.message).join("; ")) ||
             "submission failed";
           setStatus(status, msg, "error");
-          if (window.xlnfTrack) window.xlnfTrack("guild_join", { ok: false, status: res.status });
+          if (window.xlfnTrack) window.xlfnTrack("guild_join", { ok: false, status: res.status });
         }
       } catch (_err) {
         setStatus(status, "network error — try again later", "error");
-        if (window.xlnfTrack) window.xlnfTrack("guild_join", { ok: false, network_error: true });
+        if (window.xlfnTrack) window.xlfnTrack("guild_join", { ok: false, network_error: true });
       } finally {
         submit.disabled = false;
       }

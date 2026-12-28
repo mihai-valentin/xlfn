@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>XLNF</title>
-  <meta name="description" content="XLNF — a consultancy, a lab, and a vibe.">
-  <link rel="canonical" href="https://xlnf.dev/">
+  <title>XLFN</title>
+  <meta name="description" content="XLFN — a consultancy, a lab, and a vibe.">
+  <link rel="canonical" href="https://xlfn.dev/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="XLNF">
-  <meta property="og:title" content="XLNF">
-  <meta property="og:description" content="XLNF — a consultancy, a lab, and a vibe.">
-  <meta property="og:url" content="https://xlnf.dev/">
+  <meta property="og:site_name" content="XLFN">
+  <meta property="og:title" content="XLFN">
+  <meta property="og:description" content="XLFN — a consultancy, a lab, and a vibe.">
+  <meta property="og:url" content="https://xlfn.dev/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="XLNF">
-  <meta name="twitter:description" content="XLNF — a consultancy, a lab, and a vibe.">
+  <meta name="twitter:title" content="XLFN">
+  <meta name="twitter:description" content="XLFN — a consultancy, a lab, and a vibe.">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="alternate" type="text/html" href="llm.html" title="LLM-readable version">
   <link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt">
@@ -21,8 +21,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "XLNF",
-    "url": "https://xlnf.dev/",
+    "name": "XLFN",
+    "url": "https://xlfn.dev/",
     "email": "mihaivalentin373@gmail.com",
     "description": "Software consultancy and R&D lab.",
     "founder": {
@@ -44,7 +44,7 @@
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/JetBrainsMono-Regular.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/JetBrainsMono-Bold.woff2" crossorigin>
   <style>
-    /* XLNF — inlined styles (formerly assets/css/main.css). Single source of truth. */
+    /* XLFN — inlined styles (formerly assets/css/main.css). Single source of truth. */
     @font-face {
       font-family: "JetBrains Mono";
       src: url("assets/fonts/JetBrainsMono-Regular.woff2") format("woff2");
@@ -109,8 +109,8 @@
       display: flex; align-items: center; justify-content: space-between;
       gap: 12px; color: var(--muted);
     }
-    #xlnf-decoder { cursor: pointer; color: var(--accent); user-select: none; }
-    #xlnf-decoder:hover, #xlnf-decoder:focus { text-decoration: underline; outline: none; }
+    #xlfn-decoder { cursor: pointer; color: var(--accent); user-select: none; }
+    #xlfn-decoder:hover, #xlfn-decoder:focus { text-decoration: underline; outline: none; }
     #theme-toggle {
       background: transparent; border: 1px solid var(--border);
       color: var(--fg); font-family: inherit; font-size: inherit;
@@ -185,7 +185,7 @@
     // FOUC guard: apply persisted theme before first paint.
     (function () {
       try {
-        var t = localStorage.getItem("xlnf-theme");
+        var t = localStorage.getItem("xlfn-theme");
         if (!t) {
           t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
         }
@@ -225,9 +225,9 @@
   <a class="skip-link" href="#main">skip to content</a>
   <header class="site-header">
     <div class="container">
-      <p class="prompt"><span class="pwd">~/xlnf</span> $ cat index.html<span class="cursor">_</span></p>
+      <p class="prompt"><span class="pwd">~/xlfn</span> $ cat index.html<span class="cursor">_</span></p>
       <div class="header-meta">
-        <span>XLNF :: <span id="xlnf-decoder">Xtremely Lightweight Nonsense Factory</span></span>
+        <span>XLFN :: <span id="xlfn-decoder">Xtremely Lightweight Factory of Nonsense</span></span>
         <button id="theme-toggle" type="button" aria-label="toggle theme">☀</button>
       </div>
     </div>
@@ -235,10 +235,10 @@
 
   <main id="main">
     <div class="container">
-      <h1>XLNF</h1>
+      <h1>XLFN</h1>
       <p class="subtitle">// a consultancy, a lab, and a vibe.</p>
 
-      <p>XLNF is three things in a trench coat. Sometimes we ship code for clients who need the thing done right. Sometimes we disappear into the lab for weeks and come back with a prototype nobody asked for. Sometimes we just answer the phone. All three are on the menu.</p>
+      <p>XLFN is three things in a trench coat. Sometimes we ship code for clients who need the thing done right. Sometimes we disappear into the lab for weeks and come back with a prototype nobody asked for. Sometimes we just answer the phone. All three are on the menu.</p>
 
       <h2 class="section">what we do</h2>
       <ul>
@@ -329,7 +329,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      # build 0x7C4BA876 · © XLNF · est. whenever
+      # build 0x7C4BA876 · © XLFN · est. whenever
     </div>
   </footer>
 </body>

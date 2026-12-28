@@ -1,4 +1,4 @@
-// XLNF — xel.js
+// XLFN — xel.js
 // Explicit analytics for /xel/ (Xel's room), in the notes.js convention.
 //
 //   xel_index_view    — /xel/ was opened                    { episodes: <count> }
@@ -23,7 +23,7 @@
   "use strict";
 
   function track(name, props, options) {
-    if (window.xlnfTrack) window.xlnfTrack(name, props || {}, options);
+    if (window.xlfnTrack) window.xlfnTrack(name, props || {}, options);
   }
 
   // data-track value -> xel_youtube_click destination, for links that go to YouTube

@@ -1,4 +1,4 @@
-// XLNF — scroll-top.js
+// XLFN — scroll-top.js
 // Shows #scroll-top after the user scrolls past a threshold; smooth-scrolls on click.
 
 (function () {

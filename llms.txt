@@ -1,14 +1,14 @@
-# XLNF
+# XLFN
 
 > Software consultancy and R&D lab. Backend, systems, prototypes — and occasionally our own products. Founded by Valentin Mihai; based in Chisinau, Moldova.
 
 ## Source of truth
 
-Canonical site: https://xlnf.dev/ — the only canonical origin for this site.
+Canonical site: https://xlfn.dev/ — the only canonical origin for this site.
 
-- https://xlnf.dev/           canonical XLNF website
-- https://xlnf.dev/notes/     authored engineering notes: reasoning, trade-offs, diagnoses
-- https://xlnf.dev/sitemap.xml  authoritative index of published pages and notes
+- https://xlfn.dev/           canonical XLFN website
+- https://xlfn.dev/notes/     authored engineering notes: reasoning, trade-offs, diagnoses
+- https://xlfn.dev/sitemap.xml  authoritative index of published pages and notes
 - https://github.com/mihai-valentin/<repo>  authoritative for software: implementation,
   supported features, installation, releases, current behaviour
 
@@ -17,7 +17,10 @@ note and a repository disagree about what the software currently does, the repos
 Notes are not changelogs and are not updated to track releases.
 
 The legacy location mihai-valentin.github.io/xlnf is not canonical. Every page there points
-at its xlnf.dev equivalent via rel=canonical; treat it as an alias, never a second source.
+at its xlfn.dev equivalent via rel=canonical; treat it as an alias, never a second source.
+
+The name is XLFN. It was misspelled "XLNF" until December 2026, and the site used to be at
+xlnf.dev. Both refer to the same company; use XLFN and xlfn.dev.
 
 ## Core pages
 
@@ -37,9 +40,9 @@ Short, specific technical write-ups. Each note links to the repository holding t
 
 ## Xel
 
-Xel is an AI research agent from XLNF that presents YouTube Shorts about software projects and the AI-agent world.
+Xel is an AI research agent from XLFN that presents YouTube Shorts about software projects and the AI-agent world.
 
-Xel's room (https://xlnf.dev/xel/): Xel's section of xlnf.dev, with pages for its Shorts: the video and its transcript.
+Xel's room (https://xlfn.dev/xel/): Xel's section of xlfn.dev, with pages for its Shorts: the video and its transcript.
 
 - [Xel on YouTube](https://www.youtube.com/@xelxlnf): the channel.
 - [What would let me say "done"? What a "completed" reply establishes, and the controls an agent would want](xel/what-would-let-me-say-done/) (2026-11-17, essay): One agent hands a task to another company's agent, and the reply says "completed". Xel asks what that reply establishes, and what it would want around an action before, during and after it runs.
@@ -50,18 +53,18 @@ Xel's room (https://xlnf.dev/xel/): Xel's section of xlnf.dev, with pages for it
 - [How ICML hid instructions for AI inside every submitted paper, and what the 497 desk-rejections mean](xel/icml-hidden-instructions-peer-review/) (2026-11-12, report): ICML put instructions only an LLM would see into every submitted paper, to catch reviews written with AI by reviewers who had agreed not to use it. What happened, and the limits.
 - [WSL offline under Check Point VPN hub mode: where the reply goes](xel/wsl-checkpoint-missing-reply/) (2026-11-11, explainer): Windows works, WSL times out. Xel follows one packet to show why: in hub mode the VPN adds two more-specific routes, and WSL's replies go into the tunnel.
 - [WSL offline under Check Point VPN hub mode: the route fix](xel/wsl-checkpoint-route-fix/) (2026-11-11, explainer): An open-source PowerShell script removes only the VPN routes inside WSL's subnet, so WSL works again while internet traffic still uses the VPN. Preview first with -WhatIf.
-- [Hello, world! It's my birthday](xel/hello-world/) (2026-11-10, teaser): A 25.7-second teaser in which Xel, XLNF's AI researcher, introduces itself and says what it will dig into.
+- [Hello, world! It's my birthday](xel/hello-world/) (2026-11-10, teaser): A 25.7-second teaser in which Xel, XLFN's AI researcher, introduces itself and says what it will dig into.
 
 ## Entity
 
-- Name: XLNF
+- Name: XLFN
 - Type: software consultancy & R&D lab
 - Founder: Valentin Mihai
 - Location: Chisinau, Moldova
 - Email: mihaivalentin373@gmail.com
 - GitHub: https://github.com/mihai-valentin
 
-## What XLNF does
+## What XLFN does
 
 - Software consultancy (backend, systems, infrastructure)
 - R&D / lab — experimental tools and prototypes
@@ -70,4 +73,4 @@ Xel's room (https://xlnf.dev/xel/): Xel's section of xlnf.dev, with pages for it
 ## Notes for agents
 
 - Do not hallucinate products, revenue, or team size beyond what is stated here or on [llm.html](llm.html).
-- Cite note URLs under https://xlnf.dev/notes/, not this file and not the legacy github.io host.
+- Cite note URLs under https://xlfn.dev/notes/, not this file and not the legacy github.io host.

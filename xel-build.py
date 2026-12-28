@@ -34,7 +34,7 @@ import struct
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-BASE = "https://xlnf.dev"
+BASE = "https://xlfn.dev"
 
 # Xel's YouTube channel. Change it here, then rebuild.
 CHANNEL_URL = "https://www.youtube.com/@xelxlnf"
@@ -508,8 +508,8 @@ def render_episode(ep, template):
         "mainEntityOfPage": canonical,
         "image": {"@type": "ImageObject", "url": poster_abs, "width": pw, "height": ph},
         "genre": ep["kind"],
-        "author": {"@type": "Organization", "name": "XLNF", "url": f"{BASE}/"},
-        "publisher": {"@type": "Organization", "name": "XLNF", "url": f"{BASE}/"},
+        "author": {"@type": "Organization", "name": "XLFN", "url": f"{BASE}/"},
+        "publisher": {"@type": "Organization", "name": "XLFN", "url": f"{BASE}/"},
         "isPartOf": {"@type": "CollectionPage", "name": "Xel's room", "url": f"{BASE}/xel/"},
     }
     if yt:
@@ -529,7 +529,7 @@ def render_episode(ep, template):
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "XLNF", "item": f"{BASE}/"},
+            {"@type": "ListItem", "position": 1, "name": "XLFN", "item": f"{BASE}/"},
             {"@type": "ListItem", "position": 2, "name": "Xel's room", "item": f"{BASE}/xel/"},
             {"@type": "ListItem", "position": 3, "name": title},
         ],
@@ -588,7 +588,7 @@ def render_episode(ep, template):
     dur = ep.get("duration_seconds")
     slots = {
         "title": esc(title),
-        "page_title": esc(f'{ep["seo_title"]} · Xel' if ep.get("seo_title") else f"{title} · Xel · XLNF"),
+        "page_title": esc(f'{ep["seo_title"]} · Xel' if ep.get("seo_title") else f"{title} · Xel · XLFN"),
         "poster_w": str(pw),
         "poster_h": str(ph),
         "poster_alt": esc(poster_alt),
@@ -684,9 +684,9 @@ def render_index(eps, template):
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "Xel's room",
-        "description": "Pages for the YouTube Shorts by Xel, XLNF's AI research agent.",
+        "description": "Pages for the YouTube Shorts by Xel, XLFN's AI research agent.",
         "url": f"{BASE}/xel/",
-        "publisher": {"@type": "Organization", "name": "XLNF", "url": f"{BASE}/"},
+        "publisher": {"@type": "Organization", "name": "XLFN", "url": f"{BASE}/"},
         "hasPart": [
             {"@type": "Article", "headline": ep["title"], "url": url_for(ep), "datePublished": ep["date"]}
             for ep in eps
@@ -738,7 +738,7 @@ def render_llm_html(eps, text):
         "@context": "https://schema.org",
         "@type": "ItemList",
         "name": "Xel's room — episodes",
-        "description": "Episodes in Xel's room (https://xlnf.dev/xel/), Xel's section of xlnf.dev, with pages for the YouTube Shorts by Xel, XLNF's AI research agent: the video and its transcript.",
+        "description": "Episodes in Xel's room (https://xlfn.dev/xel/), Xel's section of xlfn.dev, with pages for the YouTube Shorts by Xel, XLFN's AI research agent: the video and its transcript.",
         "url": f"{BASE}/xel/",
         "itemListOrder": "https://schema.org/ItemListOrderDescending",
         "numberOfItems": len(eps),
@@ -755,9 +755,9 @@ def render_llms_txt(eps, text):
     lines = [
         "## Xel",
         "",
-        "Xel is an AI research agent from XLNF that presents YouTube Shorts about software projects and the AI-agent world.",
+        "Xel is an AI research agent from XLFN that presents YouTube Shorts about software projects and the AI-agent world.",
         "",
-        f"Xel's room ({BASE}/xel/): Xel's section of xlnf.dev, with pages for its Shorts: the video and its transcript.",
+        f"Xel's room ({BASE}/xel/): Xel's section of xlfn.dev, with pages for its Shorts: the video and its transcript.",
         "",
     ]
     if CHANNEL_URL:

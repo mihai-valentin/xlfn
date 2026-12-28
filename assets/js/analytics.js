@@ -1,6 +1,6 @@
-// XLNF — analytics.js
+// XLFN — analytics.js
 // Thin wrapper over window.posthog. Safe no-op if PostHog isn't initialized yet
-// (e.g. placeholder key, blocked by network, etc.). Exposes window.xlnfTrack.
+// (e.g. placeholder key, blocked by network, etc.). Exposes window.xlfnTrack.
 
 (function () {
   "use strict";
@@ -17,5 +17,5 @@
     }
   }
 
-  window.xlnfTrack = track;
+  window.xlfnTrack = track;
 })();

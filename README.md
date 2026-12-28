@@ -1,8 +1,8 @@
-# XLNF
+# XLFN
 
-> Xtremely Lightweight Nonsense Factory · eXperimental Lab for Nebulous Futures · eXecutable Late-Night Fever-dreams
+> Xtremely Lightweight Factory of Nonsense · eXperimental Lab for Nerds · eXecutable Late-Friday Nightmares
 
-The public site for XLNF — a consultancy, a lab, and a vibe. Single-page **card-site**. Plain HTML/CSS/JS, zero build step, served via GitHub Pages.
+The public site for XLFN — a consultancy, a lab, and a vibe. Single-page **card-site**. Plain HTML/CSS/JS, zero build step, served via GitHub Pages.
 
 ## Local preview
 
@@ -13,24 +13,24 @@ python3 -m http.server 8000
 
 ## Deploy
 
-**Live at [xlnf.dev](https://xlnf.dev/), on DigitalOcean App Platform's free static-site tier. Every push to `main` redeploys.**
+**Live at [xlfn.dev](https://xlfn.dev/), on DigitalOcean App Platform's free static-site tier. Every push to `main` redeploys.**
 
 The spec is committed at [`.do/app.yaml`](.do/app.yaml): static site, no build command, repo root served as-is, `deploy_on_push: true` on `main`. App Platform reads that file when an app is created from this repo; after that, changes are applied with `doctl apps update <app-id> --spec .do/app.yaml`.
 
 ### First-time setup (done once, in DigitalOcean)
 
 1. Create an app from this repository and let it pick up `.do/app.yaml`. Authorise the GitHub app so `deploy_on_push` can fire.
-2. Add `xlnf.dev` as a custom domain. App Platform gives you a `<something>.ondigitalocean.app` hostname and provisions a Let's Encrypt certificate.
+2. Add `xlfn.dev` as a custom domain. App Platform gives you a `<something>.ondigitalocean.app` hostname and provisions a Let's Encrypt certificate.
 
 ### DNS, in Cloudflare
 
-- `CNAME xlnf.dev -> <app>.ondigitalocean.app`. Cloudflare's CNAME flattening makes a CNAME at the apex legal, so no ALIAS/A record juggling is needed.
+- `CNAME xlfn.dev -> <app>.ondigitalocean.app`. Cloudflare's CNAME flattening makes a CNAME at the apex legal, so no ALIAS/A record juggling is needed.
 - **Leave the record DNS-only (grey cloud) until the certificate is issued.** With the orange cloud on, Cloudflare terminates TLS itself and can intercept the ACME challenge, so App Platform's certificate never validates and the domain sits in a pending state. Turn the proxy on afterwards if you want it, with SSL mode **Full (strict)** — anything less gives you a Cloudflare-to-origin leg that isn't verified.
 - `www` is handled by a Cloudflare redirect rule to the apex, not by a second App Platform domain, so only one hostname ever serves the content.
 
 ### Leaving GitHub Pages
 
-Pages still serves the old content from the **`master`** branch, which is deliberately left behind at the last pre-migration commit. `main` is the live branch now. Once `xlnf.dev` is verified working, disable Pages in the repository settings and delete `master`, otherwise the same pages stay reachable on two hostnames. Every canonical URL already points at `xlnf.dev`, so search engines consolidate on the right one in the meantime.
+Pages still serves the old content from the **`master`** branch, which is deliberately left behind at the last pre-migration commit. `main` is the live branch now. Once `xlfn.dev` is verified working, disable Pages in the repository settings and delete `master`, otherwise the same pages stay reachable on two hostnames. Every canonical URL already points at `xlfn.dev`, so search engines consolidate on the right one in the meantime.
 
 `.nojekyll` is vestigial on App Platform — it only ever mattered to Pages. Keep it until `master` is gone.
 
@@ -40,15 +40,15 @@ Pages still serves the old content from the **`master`** branch, which is delibe
 - `llm.html` — structured profile for LLMs and AI agents. No JS, semantic HTML, entity metadata, operating model, stack choices, **and an index of every note** (a human-readable list plus an `ItemList` JSON-LD block). Agents that fetch only this page still find the notes.
 - `llms.txt` — short markdown index following the [llmstxt.org](https://llmstxt.org) convention. Points agents at the core pages and gives the 3-sentence profile.
 - `notes/` — the notes layer: technical write-ups, built for search discoverability. `notes/index.html` is the listing; each note is `notes/<slug>/index.html` so the URL is a clean `/notes/<slug>/` with no server config. See [Adding a note](#adding-a-note).
-- `xel/` — **Xel's room**: one page per YouTube Short by Xel, XLNF's AI researcher, in the Shorts' field-notes look inside the site's header/footer. **Generated** by `xel-build.py` from `xel/<slug>/episode.json` + `templates/xel-*.html`; never hand-edit `xel/**/index.html`. See [Xel episodes](#xel-episodes).
+- `xel/` — **Xel's room**: one page per YouTube Short by Xel, XLFN's AI researcher, in the Shorts' field-notes look inside the site's header/footer. **Generated** by `xel-build.py` from `xel/<slug>/episode.json` + `templates/xel-*.html`; never hand-edit `xel/**/index.html`. See [Xel episodes](#xel-episodes).
 - `sitemap.xml` — hand-maintained, except the `xel:start`/`xel:end` region; **every new page needs an entry**. There is no build step to generate it.
 - `robots.txt` — served at the domain root, so it is actually read; carries the `Sitemap:` pointer. See [SEO](#seo).
 - `check-notes.py` — dev-time consistency check for the notes layer; not served, not part of a build. Run it after adding a note.
-- `assets/js/decoder.js` — XLNF backronym list + random pick + re-roll on click/Enter
+- `assets/js/decoder.js` — XLFN backronym list + random pick + re-roll on click/Enter
 - `assets/js/theme.js` — dark/light toggle with `localStorage` persistence
 - `assets/js/contact.js` — AJAX submit of `#contact-form` to Formspree (endpoint `mrerljne`); includes honeypot
 - `assets/js/scroll-top.js` — fixed "↑ top" button, appears after 400px scroll, smooth-scrolls to top
-- `assets/js/analytics.js` — `window.xlnfTrack(name, props)` wrapper over PostHog. Init is inlined in `index.html` `<head>`. EU Cloud, no cookies, `persistence: "sessionStorage"`, autocapture off, session recording off. Tracked events: `decoder_reroll`, `theme_toggle`, `contact_submit` (+ automatic pageview).
+- `assets/js/analytics.js` — `window.xlfnTrack(name, props)` wrapper over PostHog. Init is inlined in `index.html` `<head>`. EU Cloud, no cookies, `persistence: "sessionStorage"`, autocapture off, session recording off. Tracked events: `decoder_reroll`, `theme_toggle`, `contact_submit` (+ automatic pageview).
 - `assets/js/notes.js` — notes analytics: `note_view`, `note_read` (75% scroll depth) and `notes_index_view`. See [Analytics](#analytics).
 - `assets/js/posthog.js` — the PostHog init, for pages that don't inline it. `index.html` keeps its own inlined copy so its pageview fires before first paint; notes load this deferred instead. **Two copies of the same config — change both.**
 - `assets/css/notes.css` — shared stylesheet for `notes/`. The design tokens are duplicated from `index.html`'s inlined block, deliberately: inlining is what keeps the landing page a single request, and one shared file is what keeps N notes from drifting apart. Change tokens in both.
@@ -91,7 +91,7 @@ python3 check-notes.py    must pass before committing
 | `schema` | `1` | required |
 | `slug` | string | required; must equal the directory name; `[a-z0-9-]` |
 | `title` | string | required |
-| `seo_title` | string ≤ 54 chars | optional; the search-result `<title>` (rendered "seo_title · Xel"). Without it the `<title>` is "title · Xel · XLNF", which Google cuts at about 60 characters. `og:title`, the `<h1>` and the JSON-LD headline always use `title` |
+| `seo_title` | string ≤ 54 chars | optional; the search-result `<title>` (rendered "seo_title · Xel"). Without it the `<title>` is "title · Xel · XLFN", which Google cuts at about 60 characters. `og:title`, the `<h1>` and the JSON-LD headline always use `title` |
 | `date` | `YYYY-MM-DD` | required; list order is newest first |
 | `updated` | `YYYY-MM-DD` | optional; feeds `dateModified` and the sitemap `lastmod` |
 | `kind` | `teaser` \| `digest` \| `explainer` \| `deep-dive` \| `report` \| `essay` | required. `essay` = Xel's own argument around an invented example, with a few sourced lines |
@@ -105,7 +105,7 @@ python3 check-notes.py    must pass before committing
 | `claims` | `[{id, statement, quotes: [..], source}]` | `id` like `C001`; at least one verbatim quote each. **Required (≥ 1) for `digest`, `explainer`, `deep-dive`; optional for `teaser`** |
 | `claims[].source` | `{project, path, lines, commit, url}` or `{publisher, title, url, published?, accessed?, quote_link?}` | a repo blob needs `project`+`path`+`commit` (hex), or `url`; `url` null means "private repository, no public link". A web page (`url` + `title`, no `project`) renders as publisher · linked title · published/accessed dates · "quote in context" (`quote_link`, usually a `#:~:text=` link) |
 | `disclosure` | string | required; shown verbatim |
-| `actions` | `[{kind, label, url, primary?}]` | optional; non-empty if present. `kind` `[a-z0-9-]` (`fix`, `guide`, …); `url` https; at most one `primary`. Present = **problem-first layout**: under the title come `applies_to` and these buttons (primary first, dominant, ≥ 44 px tap target), and the summary moves below the Short. On `/xel/` the entry gets direct links too: short labels for `fix` ("Get the fix") and `guide` ("Read the explanation"), `label` otherwise, plus "Watch the episode". Analytics `to` is `github` for github.com URLs, else the action's `kind` (e.g. `source`). The catalogue's episode link reads "Open the episode" until `youtube_id` is set. `https://xlnf.dev/...` URLs are rendered root-relative |
+| `actions` | `[{kind, label, url, primary?}]` | optional; non-empty if present. `kind` `[a-z0-9-]` (`fix`, `guide`, …); `url` https; at most one `primary`. Present = **problem-first layout**: under the title come `applies_to` and these buttons (primary first, dominant, ≥ 44 px tap target), and the summary moves below the Short. On `/xel/` the entry gets direct links too: short labels for `fix` ("Get the fix") and `guide` ("Read the explanation"), `label` otherwise, plus "Watch the episode". Analytics `to` is `github` for github.com URLs, else the action's `kind` (e.g. `source`). The catalogue's episode link reads "Open the episode" until `youtube_id` is set. `https://xlfn.dev/...` URLs are rendered root-relative |
 | `applies_to` | string | optional; one sentence, shown under the title (only in the problem-first layout) |
 | `requirements` | `[string]` | optional; rendered as "What you need" at the top of the main column |
 | `limitations` | `[string]` | optional; rendered as "Limitations" after it ("Limits" for `report` and `essay`) |
@@ -120,7 +120,7 @@ The channel link is a site constant, `CHANNEL_URL` in `xel-build.py` (https://ww
 
 ## Analytics
 
-PostHog EU Cloud, no cookies, tab-scoped storage, autocapture and session recording off. Pageviews are automatic (`capture_pageview: true`); everything else is an explicit `window.xlnfTrack(name, props)` call.
+PostHog EU Cloud, no cookies, tab-scoped storage, autocapture and session recording off. Pageviews are automatic (`capture_pageview: true`); everything else is an explicit `window.xlfnTrack(name, props)` call.
 
 | Event | Fired when | Properties |
 |---|---|---|
@@ -160,14 +160,14 @@ The alternative, if the no-storage posture ever needs restoring, is `cookieless_
 
 What is in place: per-page titles and descriptions, canonical URLs, Open Graph and Twitter cards, JSON-LD (`Organization` on the homepage, `Blog` on the notes index, `TechArticle` + breadcrumbs per note), a sitemap, and internal links in both directions between homepage, index and notes.
 
-`robots.txt` works properly now. On the old project-Pages URL the site lived under `/xlnf/`, where `robots.txt` has no authority — only the domain root does — so crawlers never read it and never saw its `Sitemap:` line, and the sitemap had to be submitted by hand. On `xlnf.dev` the file sits at the root of its own domain, so it is read and the sitemap is discoverable on its own.
+`robots.txt` works properly now. On the old project-Pages URL the site lived under `/xlnf/`, where `robots.txt` has no authority — only the domain root does — so crawlers never read it and never saw its `Sitemap:` line, and the sitemap had to be submitted by hand. On `xlfn.dev` the file sits at the root of its own domain, so it is read and the sitemap is discoverable on its own.
 
-Still worth doing once: add `xlnf.dev` as a property in Google Search Console and Bing Webmaster Tools and submit `https://xlnf.dev/sitemap.xml` directly. Discovery works without it now; submitting just makes indexing faster and gives you the coverage reports.
+Still worth doing once: add `xlfn.dev` as a property in Google Search Console and Bing Webmaster Tools and submit `https://xlfn.dev/sitemap.xml` directly. Discovery works without it now; submitting just makes indexing faster and gives you the coverage reports.
 
-Canonical URLs are absolute and hardcoded to `https://xlnf.dev`. Changing domain again means a find-and-replace across every page plus `sitemap.xml`, `robots.txt`, `llms.txt`, `llm.html` and the `BASE` constant in `check-notes.py` — 72 occurrences last time.
+Canonical URLs are absolute and hardcoded to `https://xlfn.dev`. Changing domain again means a find-and-replace across every page plus `sitemap.xml`, `robots.txt`, `llms.txt`, `llm.html` and the `BASE` constant in `check-notes.py` — 72 occurrences last time.
 
-**While `master` still exists**, GitHub Pages serves a copy of the site on `mihai-valentin.github.io/xlnf`. The canonicals there point at `xlnf.dev`, which is what you want, but the duplicate only fully goes away when Pages is switched off.
+**While `master` still exists**, GitHub Pages serves a copy of the site on `mihai-valentin.github.io/xlnf`. The canonicals there point at `xlfn.dev`, which is what you want, but the duplicate only fully goes away when Pages is switched off.
 
 ## License
 
-© XLNF. All rights reversed.
+© XLFN. All rights reversed.
