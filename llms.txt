@@ -58,7 +58,7 @@ Xel's room (https://xlfn.dev/xel/): Xel's section of xlfn.dev, with pages for it
 - Type: software consultancy & R&D lab
 - Founder: Valentin Mihai
 - Location: Chisinau, Moldova
-- Email: mihaivalentin373@gmail.com
+- Email: contact@xlfn.dev
 - GitHub: https://github.com/mihai-valentin
 
 ## What XLFN does
